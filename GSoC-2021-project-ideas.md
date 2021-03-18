@@ -45,7 +45,7 @@ Before you apply, you may join the Activeloop Hub Slack (slack.activeloop.ai) to
 Please hit up @Mikayel or @Vinn anytime in the community slack if you need any help. Alternatively, you may send a note to gsoc@activeloop.ai.
 
 ### Getting Started
-* If you haven’t already, please join the [Slack channel](slack.activeloop.ai)
+* If you haven’t already, please join the [Slack channel](http://slack.activeloop.ai)
 * Take a look at the [documentation](https://docs.activeloop.ai/en/latest/?utm_source=github&utm_medium=readme&utm_campaign=gsoc).
 * Check out the [contributing guidelines](https://github.com/activeloopai/Hub/blob/master/CONTRIBUTING.md).
 * If you are comfortable enough to submit a PR, here is the [template](https://github.com/activeloopai/Hub/issues/new/choose) to do so.
@@ -76,7 +76,7 @@ The key factors we evaluate are:
    * Email and GitHub
    * Time commitments over the summer
 
-Share drafted applications in the #gsoc [Slack channel](slack.activeloop.ai) for feedback! For accessibility needs, please email [gsoc@activeloop.ai](https://mail.google.com/mail/?view=cm&fs=1&tf=1&to=gsoc@activeloop.ai).
+Share drafted applications in the #gsoc [Slack channel](http://slack.activeloop.ai) for feedback! For accessibility needs, please email [gsoc@activeloop.ai](https://mail.google.com/mail/?view=cm&fs=1&tf=1&to=gsoc@activeloop.ai).
 
 ## Project Ideas List
 
