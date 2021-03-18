@@ -212,7 +212,7 @@ Rating: Hard
 
 Rating: Hard
 
-Description: Some of the user's store petabyte-scale datasets. They are using widely used compression techniques (gzip, png, jpeg, lz4, you name it). If a compression technique could be learned using ML algorithms it can significantly save costs and optimize storage.
+**Description**: Some of the user's store petabyte-scale datasets. They are using widely used compression techniques (gzip, png, jpeg, lz4, you name it). If a compression technique could be learned using ML algorithms it can significantly save costs and optimize storage.
 
 - Skills: Good experience with Python, ML, and C++.
 - Expected outcome: Custom learned lossless compression technique for storing a dataset. Either the model does the compression or finds the best kernel within classic algorithms. Specific datasets learn the data distribution first and then efficiently compress it. Requires extensive benchmarking for both efficiency and effectiveness of the compression technique.
