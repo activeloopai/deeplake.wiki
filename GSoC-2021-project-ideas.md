@@ -11,7 +11,7 @@ This page lists a number of ideas for Google Summer of Code projects for Hub, pl
 
 ### Who is using Hub?
 
-Hub is developed by team Activeloop (activeloop.ai) is being used by Google, Waymo, Red Cross, World Resources Institute, Omdena, and others.
+Hub is developed by team Activeloop ([activeloop.ai](http://activeloop.ai/?utm_source=github&utm_medium=readme&utm_campaign=gsoc)) is being used by Google, Waymo, Red Cross, World Resources Institute, Omdena, and others.
 
 ### Hub Features
 
