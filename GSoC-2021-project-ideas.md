@@ -1,5 +1,6 @@
 ## Introduction
 
+
 **Data scientists lose a lot of time managing data. We want to fix that by introducing a new standard for working with unstructured data. Will you help us achieve that?**
 
 This is the Google Summer of Code 2021 (GSoC'21) ideas page for [Hub](github.com/activeloopai/hub). Hub is the fastest way to store, access & manage datasets with version-control for PyTorch/TensorFlow. Hub unifies the storage for datasets, making them streamable & accessible from any machine at any scale for AI/ML. 
@@ -75,7 +76,7 @@ The key factors we evaluate are:
    * Email and GitHub
    * Time commitments over the summer
 
-Share drafted applications in the #gsoc [Slack channel](slack.activeloop.ai) for feedback! For accessibility needs, please email gsoc@activeloop.ai.
+Share drafted applications in the #gsoc [Slack channel](slack.activeloop.ai) for feedback! For accessibility needs, please email [gsoc@activeloop.ai](https://mail.google.com/mail/?view=cm&fs=1&tf=1&to=gsoc@activeloop.ai).
 
 ## Project Ideas List
 
@@ -102,7 +103,7 @@ Rating: Easy
 
 - Skills: Good experience with Python and familiarity with different types of data
 - Expected outcome: This project would make Hub support even more types of data more efficiently.
-- Mentor: Abhinav Tuli
+- Mentor: [Abhinav Tuli](https://github.com/AbhinavTuli) (slack: @Abhinav Tuli)
 
 
 ### Explore and optimize popular datasets for Hub
