@@ -4,8 +4,8 @@ Kaggle is currently hosting [Plant Pathology 2021](https://www.kaggle.com/c/plan
 That's okay. We will award $500 to teams that place in the top 100 and meets conditions (below).
 
 ## Conditions
-Notebook. Your submitted notebook must use Hub in some way. For example, using Hub for image augmentation.
-Team. Your team should have at least two members. (Kaggle has a maximum team size of five members.)
+* **Notebook**. Your submitted notebook must use Hu* b in some way. For example, using Hub for image augmentation.
+* **Team**. Your team should have at least two members. (Kaggle has a maximum team size of five members.)
 
 ## Sign up
 Interested members should contact vin@activeloop.ai.
