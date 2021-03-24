@@ -1,11 +1,14 @@
 # Plant Pathology 2021
-Kaggle is currently hosting "Plant Pathology 2021", an image classification competition. Since this is a research challenge, there are no prizes for a successful submission.
+Kaggle is currently hosting [Plant Pathology 2021](https://www.kaggle.com/c/plant-pathology-2021-fgvc8/rules), an image classification competition. Kaggle will not award successful submissions since this is a research challenge associated.
 
-We will sponsor teams for this competition. We will award $500 to team that placed in the top 100 and meets conditions (below).
+That's okay. We will award $500 to teams that place in the top 100 and meets conditions (below).
 
 ## Conditions
-Notebook. Your notebook must use Hub in some capacity.
+Notebook. Your submitted notebook must use Hub in some way. For example, using Hub for image augmentation.
 Team. Your team should have at least two members. (Kaggle has a maximum team size of five members.)
+
+## Sign up
+Interested members should contact vin@activeloop.ai.
 
 
 
