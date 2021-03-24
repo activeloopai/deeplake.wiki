@@ -7,6 +7,9 @@ That's okay! We will award $500 to teams that place in the top 100 and meets con
 * **Notebook must include Hub.** Your submitted notebook must use Hub in some way. For example, using Hub for image augmentation.
 * **Team**. Your team should have at least two members. (Kaggle has a maximum team size of five members.)
 
+## Deadline
+Entries must be submitted by May 19, 2021.
+
 ## Sign up
 Interested members should contact vin@activeloop.ai.
 
