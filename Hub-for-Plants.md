@@ -8,7 +8,7 @@ That's okay! We will award $500 to teams that place in the top 20 and meets cond
 * **Team size**. Your team should have at least one Hub member. (Note: Kaggle has a maximum team size of five members.)
 
 ## Deadline
-Entries must be submitted by May 19, 2021.
+Entries must be submitted through Kaggle by May 19, 2021.
 
 ## Sign up
 Interested members should contact vin@activeloop.ai.
