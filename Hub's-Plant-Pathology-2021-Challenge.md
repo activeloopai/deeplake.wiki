@@ -14,7 +14,7 @@ Entries must be submitted through Kaggle by May 19, 2021.
 Interested members should contact vin@activeloop.ai.
 
 # Interested members (slack handles)
-* Dhiganth Rao
+* [Dhiganth Rao ](https://github.com/dhiganthrao)
 * Harshit Kumar Sankhla
 * Gusti Triandi Winata
 * haritsahm
@@ -24,3 +24,4 @@ Interested members should contact vin@activeloop.ai.
 * Eshan 
 * MUHAMMAD HARITSAH MUKHLIS
 * Prateek
+* [DebadityaPal](https://github.com/DebadityaPal)
