@@ -23,5 +23,5 @@ Interested members should contact vin@activeloop.ai.
 * Haswanth Aekula 
 * Eshan 
 * MUHAMMAD HARITSAH MUKHLIS
-* Prateek
+* [Prateek ](https://github.com/nerdishhomosapein)
 * [DebadityaPal](https://github.com/DebadityaPal)
