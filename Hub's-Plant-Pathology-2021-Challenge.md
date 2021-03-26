@@ -18,7 +18,7 @@ Interested members should contact vin@activeloop.ai.
 * Harshit Kumar Sankhla
 * Gusti Triandi Winata
 * haritsahm
-* Harshit Kumar Sankhla
+* [Harshit Kumar Sankhla](https://github.com/harshitsankhla)
 * Vaughn Mcgill Adami
 * Haswanth Aekula 
 * Eshan 
