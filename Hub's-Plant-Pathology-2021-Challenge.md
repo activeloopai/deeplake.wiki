@@ -7,13 +7,16 @@ That's okay! We will award $500 to teams that place in the top 20 and meet the f
 * **Submitted solutions must include Hub.** Your submitted notebook must use Hub in some way. For example, using Hub @transform for image augmentation pipelines or distributed training.
 * **Team size**. Your team should have at least one Hub member. (Note: Kaggle has a maximum team size of five members.)
 
+## Quickstart
+This [notebook](https://github.com/mynameisvinn/Hub-Tutorials/blob/master/Pushing%20Plant%20Pathology%20Dataset%20to%20Hub.ipynb) demonstrates pushing datasets to Hub.
+
 ## Deadline
 Entries must be submitted through Kaggle by May 19, 2021.
 
 ## Sign up
 Interested members should contact vin@activeloop.ai.
 
-# Interested members (slack handles)
+## Interested members
 * [Dhiganth Rao ](https://github.com/dhiganthrao)
 * Harshit Kumar Sankhla
 * Gusti Triandi Winata
