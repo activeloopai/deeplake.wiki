@@ -1,3 +1,9 @@
+## Dataset
+Once you've created a `hub.Dataset` called `ds`:
+```python
+ds["image", 5] = np.random.uniform((100, 100))
+```
+
 ## Can I keep my dataset private?
 Of course! When you create a hub.Dataset object:
 ```python
