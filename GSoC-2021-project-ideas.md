@@ -175,6 +175,36 @@ Rating: Hard
 
 **Description**: Generate datasets with the goal of improving accuracy. One of the best ways to improve a model is by improving the dataset itself. The goal here is to generate multiple "plugin" type strategies to auto-generate datasets and train a model on each generated dataset. This model is then tested on the original test data to generate accuracy metrics and further tune the dataset.
 
+Allow auto improvement on model performance (accuracy etc.) by automatically applying various transformations on the given dataset and retraining.
+
+Create a list of generic hub.transforms:
+- Augmentation
+- Segmentation
+- Crop
+- Rotation
+- Zoom
+- etc.
+
+
+Use various generic hub.transform to create new datasets. Train on these new datasets and see if accuracy improves.
+
+Process:
+- Search the hyperparameter space where HP are various strategies and parameters inside it.
+- Create 10 datasets using various strategies, check accuracies.
+- Pick the dataset with the highest accuracy and regenerate the datasets for next experiment
+
+Use Hyper Parameter search algorithms to generate these experiments to run on the dataset.
+
+Deliverables:
+- Ability to train & validate each dataset and use the results to rank the strategy.
+- Use previous results to generate new experiments
+
+Requirements:
+- Experience with python programming
+- Experience with TensorFlow, pytorch, and other ML frameworks
+- Experience with hyperparameter search, auto-tuning and autoML for existing frameworks
+- Prior experience in delivering and productionizing ML models.
+
 Metrics include: 
 1. Training loss/accuracy
 2. Validation loss/accuracy
