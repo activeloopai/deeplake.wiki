@@ -1,5 +1,8 @@
 ## Can I keep my dataset private?
-Of course! When you create a hub.Dataset object, set public=False. It'd look like this `hub.Dataset(url='foo', public=False)`.
+Of course! When you create a hub.Dataset object:
+```python
+hub.Dataset(url='foo', public=False)  # private dataset
+```
 
 ## How do I pull/download an existing dataset?
 You can lazily fetch an existing dataset with:
