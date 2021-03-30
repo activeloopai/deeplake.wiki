@@ -1,5 +1,3 @@
-## What is a schema? Why do we need it?
-
 ## Can I keep my dataset private?
 Of course! When you create a hub.Dataset object, set public=False. It'd look like this `hub.Dataset(url='foo', public=False)`.
 
@@ -23,4 +21,8 @@ slice = data['image', 0].compute()  # nothing is executed until compute is calle
 ```
 
 ## Can I clone an existing dataset?
-
+To clone an existing data:
+```python
+data = hub.load('activeloop/mnist')
+clone = data.copy(dst_url='mynameisvinn/foobar'
+```
