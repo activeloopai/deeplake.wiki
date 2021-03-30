@@ -1,7 +1,8 @@
-## Dataset
+## Creating and filling a Dataset
 Once you've created a `hub.Dataset` called `ds`:
 ```python
-ds["image", 5] = np.random.uniform((100, 100))
+ds = hub.load('activeloop/mnist')
+ds["image", 0] = np.random.uniform((28, 28, 3))
 ```
 
 ## Can I keep my dataset private?
