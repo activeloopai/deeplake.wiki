@@ -1,17 +1,26 @@
-What is a schema? Why do we need it?
+## What is a schema? Why do we need it?
 
-Can I keep my dataset private?
+## Can I keep my dataset private?
 Of course! When you create a hub.Dataset object, set public=False. It'd look like this `hub.Dataset(url='foo', public=False)`.
 
-How do I pull/download an existing dataset?
+## How do I pull/download an existing dataset?
 You can lazily fetch an existing dataset with:
 ```python
 data = hub.load('activeloop/mnist')
 ```
 
-How do I convert a Hub Dataset for use with PyTorch?
+## How do I convert a Hub Dataset for use with PyTorch?
+```python
+data = hub.load('activeloop/mnist')
+pyt_data = data.to_pytorch()
+torch.Dataloader(pyt_data)
+```
+## How do I fetch a slice of an existing dataset?
+You can lazily fetch an existing dataset with:
+```python
+data = hub.load('activeloop/mnist')
+slice = data['image', 0].compute()  # nothing is executed until compute is called
+```
 
-How do I fetch a slice of an existing dataset?
-
-Can I clone an existing dataset?
+## Can I clone an existing dataset?
 
