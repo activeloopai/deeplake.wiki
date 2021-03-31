@@ -1,4 +1,4 @@
-# Use activeloopai Hub to handle your data in a CVPR Kaggle challenge, win up to $1000. 
+# Kaggle's Herbarium 2021 Half Earth Challenge
 Kaggle is currently hosting [the Half-Earth Challenge](https://www.kaggle.com/c/herbarium-2021-fgvc8), an image classification competition. This dataset has more than 2.5m images representing ~60k species. There are no cash prizes for successful submissions since this is an academic research challenge (part of this year's [CVPR](http://cvpr2021.thecvf.com/) workshop).
 
 That's okay! We will award $1000 to top 5 teams that use Hub in their project, provided they meet the conditions listed below.
