@@ -1,17 +1,17 @@
-## Creating and filling a Dataset
+### Creating and filling a Dataset
 Once you've created a `hub.Dataset` called `ds`:
 ```python
 ds = hub.load('activeloop/mnist')
 ds["image", 0] = np.random.uniform((28, 28, 3))
 ```
 
-## Can I keep my dataset private?
+### Can I keep my dataset private?
 Of course! When you create a hub.Dataset object:
 ```python
 hub.Dataset(url='foo', public=False)  # private dataset
 ```
 
-## How do I pull/download an existing dataset?
+### How do I pull/download an existing dataset?
 You can lazily fetch an existing dataset with:
 ```python
 data = hub.load('activeloop/mnist')
@@ -23,14 +23,14 @@ data = hub.load('activeloop/mnist')
 pyt_data = data.to_pytorch()
 torch.Dataloader(pyt_data)
 ```
-## How do I fetch a slice of an existing dataset?
+### How do I fetch a slice of an existing dataset?
 You can lazily fetch an existing dataset with:
 ```python
 data = hub.load('activeloop/mnist')
 slice = data['image', 0].compute()  # nothing is executed until compute is called
 ```
 
-## Can I clone an existing dataset?
+### Can I clone an existing dataset?
 To clone an existing data:
 ```python
 data = hub.load('activeloop/mnist')
