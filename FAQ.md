@@ -36,3 +36,6 @@ To clone an existing data:
 data = hub.load('activeloop/mnist')
 clone = data.copy(dst_url='mynameisvinn/foobar'
 ```
+
+### Would I run into trouble for sharing datasets?
+It is your responsibility to determine whether you have permission to use the dataset under the dataset's license.
