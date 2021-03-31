@@ -5,9 +5,9 @@ That's okay! We will award $1000 to top 5 teams that use Hub in their project, p
 
 ## Conditions
 
-*Submitted solutions must include Hub.* Your submitted notebook must use Hub in some way. For example, using Hub @transform for image augmentation pipelines or for distributed training.
+*Submitted solutions must include Hub. Your submitted notebook must use Hub in some way. For example, using Hub @transform for image augmentation pipelines or for distributed training.
 
-*Team size*. Your team should have at least one Hub community member. (Note: Kaggle has a maximum team size of five members). Upon joining the community, please drop a note to @Vinn, so we know you’re participating!
+*Team size. Your team should have at least one Hub community member. (Note: Kaggle has a maximum team size of five members). Upon joining the community, please drop a note to @Vinn, so we know you’re participating!
 
 DeadlineEntries must be submitted through Kaggle by May 19, 2021.
 
@@ -16,7 +16,7 @@ DeadlineEntries must be submitted through Kaggle by May 19, 2021.
 [Github repo](https://github.com/visipedia/herbarium_comp)
 
 ## Sign up
-Interested members should fill in this form (https://forms.gle/EDbGwqsa2HfMf6C39). 
+Interested members should fill in this [form]((https://forms.gle/EDbGwqsa2HfMf6C39)). 
 
-Don’t forget to join our community slack here (slack.activeloop.ai)
+Don’t forget to join our community slack [here](slack.activeloop.ai)
 
