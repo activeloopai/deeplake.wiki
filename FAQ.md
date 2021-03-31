@@ -17,7 +17,7 @@ You can lazily fetch an existing dataset with:
 data = hub.load('activeloop/mnist')
 ```
 
-## How do I convert a Hub Dataset for use with PyTorch?
+### How do I convert a Hub Dataset for use with PyTorch?
 ```python
 data = hub.load('activeloop/mnist')
 pyt_data = data.to_pytorch()
