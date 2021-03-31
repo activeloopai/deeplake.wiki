@@ -6,7 +6,7 @@ ds["image", 0] = np.random.uniform((28, 28, 3))
 ```
 
 ### Can I keep my dataset private?
-Of course! When you create a hub.Dataset object:
+Of course! When you create a `hub.Dataset object`:
 ```python
 hub.Dataset(url='foo', public=False)  # private dataset
 ```
