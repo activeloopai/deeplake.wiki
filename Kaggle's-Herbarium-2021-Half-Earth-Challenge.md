@@ -9,10 +9,10 @@ That's okay! We will award $1000 to top 5 teams that use Hub in their project, p
 
 * **Team size**. Your team should have at least one Hub community member. (Note: Kaggle has a maximum team size of five members). Upon joining the community, please drop a note to @Vinn, so we know you’re participating!
 
-DeadlineEntries must be submitted through Kaggle by May 19, 2021.
+## Deadline
+Entries must be submitted through Kaggle by May 19, 2021.
 
 ## Additional Information
-
 [Github repo](https://github.com/visipedia/herbarium_comp)
 
 ## Sign up
