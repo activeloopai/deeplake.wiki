@@ -14,7 +14,7 @@ This [notebook](https://github.com/mynameisvinn/Hub-Tutorials/blob/master/Pushin
 Entries must be submitted through Kaggle by May 19, 2021.
 
 ## Sign up
-Interested members should contact [this form](https://docs.google.com/forms/d/e/1FAIpQLSd2P-HZIplsiji4eSKp7aj1gXXjLrRb-X34G-h79bUy9oTOag/viewform).
+Interested members should fill in this brief [form](https://docs.google.com/forms/d/e/1FAIpQLSd2P-HZIplsiji4eSKp7aj1gXXjLrRb-X34G-h79bUy9oTOag/viewform).
 
 ## Interested members
 * [Dhiganth Rao ](https://github.com/dhiganthrao)
