@@ -14,9 +14,7 @@ This [notebook](https://github.com/mynameisvinn/Hub-Tutorials/blob/master/Pushin
 Entries must be submitted through Kaggle by May 19, 2021.
 
 ## Sign up
-Interested members should contact vin@activeloop.ai.
-
-<iframe src="https://docs.google.com/forms/d/e/1FAIpQLSd2P-HZIplsiji4eSKp7aj1gXXjLrRb-X34G-h79bUy9oTOag/viewform?embedded=true" width="640" height="729" frameborder="0" marginheight="0" marginwidth="0">Loading…</iframe>
+Interested members should contact [this form](https://docs.google.com/forms/d/e/1FAIpQLSd2P-HZIplsiji4eSKp7aj1gXXjLrRb-X34G-h79bUy9oTOag/viewform).
 
 ## Interested members
 * [Dhiganth Rao ](https://github.com/dhiganthrao)
