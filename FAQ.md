@@ -1,3 +1,4 @@
+## Beginners
 ### Creating a Dataset
 Once you've created a `hub.Dataset` called `ds`:
 ```python
@@ -40,5 +41,12 @@ data = hub.load('activeloop/mnist')
 clone = data.copy(dst_url='mynameisvinn/foobar')
 ```
 
+
 ### Would I run into trouble for sharing datasets?
 It is your responsibility to determine whether you have permission to use the dataset under the dataset's license.
+
+## Intermediate
+
+### How can I speed up my transforms?
+
+## Expert
