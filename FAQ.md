@@ -34,10 +34,10 @@ slice = data['image', 0].compute()  # nothing is executed until compute is calle
 ```
 
 ### Can I clone an existing dataset?
-To clone an existing data:
+Cloning an existing Hub dataset is straightforward:
 ```python
 data = hub.load('activeloop/mnist')
-clone = data.copy(dst_url='mynameisvinn/foobar'
+clone = data.copy(dst_url='mynameisvinn/foobar')
 ```
 
 ### Would I run into trouble for sharing datasets?
