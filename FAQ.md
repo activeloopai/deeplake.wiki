@@ -21,12 +21,6 @@ y = data['labels']
 ```
 To find existing datasets, visit the [app](https://app.activeloop.ai/datasets/popular?tag=activeloop%2Fobjectron_camera).
 
-### How do I convert a Hub Dataset for use with PyTorch?
-```python
-data = hub.load('activeloop/mnist')
-pyt_data = data.to_pytorch()
-torch.Dataloader(pyt_data)
-```
 ### How do I fetch a slice of an existing dataset?
 You can lazily fetch an existing dataset with:
 ```python
@@ -46,7 +40,14 @@ clone = data.copy(dst_url='mynameisvinn/foobar')
 It is your responsibility to determine whether you have permission to use the dataset under the dataset's license.
 
 ## Intermediate
-
+### How do I prepare a `hub.Dataset` for use with PyTorch?
+Because `hub.Dataset` store data as tensors, you can easily convert data in hub format to something that can be consumed by PyTorch.
+```python
+data = hub.load('activeloop/mnist')
+pyt_data = data.to_pytorch()
+torch.Dataloader(pyt_data)
+```
+Note: Pay special attention to data types, as data dtype needs to match model dtype.
 ### How can I speed up my transforms?
 
 ## Expert
