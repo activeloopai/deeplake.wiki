@@ -1,4 +1,4 @@
-### Creating and filling a Dataset
+### Creating a Dataset
 Once you've created a `hub.Dataset` called `ds`:
 ```python
 ds = hub.load('activeloop/mnist')
@@ -15,6 +15,8 @@ hub.Dataset(url='foo', public=False)  # private dataset
 You can lazily fetch an existing dataset with:
 ```python
 data = hub.load('activeloop/mnist')
+X = data['images']
+y = data['labels']
 ```
 To find existing datasets, visit the [app](https://app.activeloop.ai/datasets/popular?tag=activeloop%2Fobjectron_camera).
 
