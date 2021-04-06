@@ -1,3 +1,6 @@
+# Summary
+This is a collection of frequently asked questions. For more details, please explore the [official documentation](https://docs.activeloop.ai/en/latest/).
+
 ## Beginners
 ### Creating a Dataset
 Once you've created a `hub.Dataset` called `ds`:
@@ -39,7 +42,7 @@ clone = data.copy(dst_url='mynameisvinn/foobar')
 ### Would I run into trouble for sharing datasets?
 It is your responsibility to determine whether you have permission to use the dataset under the dataset's license.
 
-## Intermediate
+## Proficient Users
 ### How do I prepare a `hub.Dataset` for use with PyTorch?
 Because `hub.Dataset` store data as tensors, you can easily convert data in hub format to something that can be consumed by PyTorch.
 ```python
@@ -49,5 +52,3 @@ torch.Dataloader(pyt_data)
 ```
 Note: Pay special attention to data types, as data dtype needs to match model dtype.
 ### How can I speed up my transforms?
-
-## Expert
