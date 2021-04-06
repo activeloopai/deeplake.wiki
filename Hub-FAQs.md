@@ -2,7 +2,7 @@
 This is a collection of frequently asked questions. For more details, please explore the [official documentation](https://docs.activeloop.ai/en/latest/).
 
 ## Beginners
-### Creating a Dataset
+### Creating a Dataset in 2 minutes
 Let's create a `hub.Dataset` to hold images. We start by defining a `hub.Schema`:
 
 ```python
@@ -44,22 +44,23 @@ data = hub.load('activeloop/mnist')
 X = data['images']
 y = data['labels']
 ```
-To find existing datasets, visit the [app](https://app.activeloop.ai/datasets/popular?tag=activeloop%2Fobjectron_camera).
+To find existing datasets, visit the [app](https://app.activeloop.ai/datasets/popular?tag=activeloop%2Fobjectron_camera). Some popular ones include `mnist` and `coco`
 
-### How do I fetch a slice of an existing dataset?
-You can lazily fetch an existing dataset with:
+### How do I slice an existing dataset?
+If you don't need the entire dataset (perhaps you only need a slice for exploratory data analysis), you can fetch a subset of the entire dataset.
+
+Let's say we only want the first 100 samples of mnist. We can define the slice with:
 ```python
 data = hub.load('activeloop/mnist')
-slice = data['image', 0].compute()  # nothing is executed until compute is called
+slice = data['image', 0:100]  # define the slice
+slice.compute()  # nothing is executed until compute is called
 ```
-
 ### Can I clone an existing dataset?
-Cloning an existing Hub dataset is straightforward:
+Cloning an existing `hub.Dataset` is straightforward:
 ```python
 data = hub.load('activeloop/mnist')
 clone = data.copy(dst_url='mynameisvinn/foobar')
 ```
-
 
 ### Would I run into trouble for sharing datasets?
 It is your responsibility to determine whether you have permission to use the dataset under the dataset's license.
