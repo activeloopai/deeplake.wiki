@@ -3,10 +3,32 @@ This is a collection of frequently asked questions. For more details, please exp
 
 ## Beginners
 ### Creating a Dataset
-Once you've created a `hub.Dataset` called `ds`:
+Let's create a `hub.Dataset` to hold images. We start by defining a `hub.Schema`:
+
 ```python
-ds = hub.load('activeloop/mnist')
-ds["image", 0] = np.random.uniform((28, 28, 3))
+import numpy as np
+import hub
+from hub.schema import Image
+
+my_schema = {
+    "image": Image((28, 28, 3))
+}
+```
+As you can see, we specify the "shape" of our images (in this case it is 28x28x3).
+
+We then define a destination `dst`. Later on, we will push our dataset to this `dst`.
+```python
+dst = `mynameisvinn/foo`
+```
+Now that we have our schema `my_schema` and a destination `dst`, we can instantiate a `hub.Dataset` called `ds`. This object will be empty because we haven't populated it yet.
+```python
+n_samples = 100
+ds = hub.Dataset(url, shape=(n_samples,), schema=my_schema)
+```
+Finally, let's populate it with dummy data:
+```python
+for i in range(len(ds)):
+    ds["image", i] = np.ones((28, 28), dtype="uint8")
 ```
 
 ### Can I keep my dataset private?
