@@ -44,11 +44,22 @@ It is your responsibility to determine whether you have permission to use the da
 
 ## Proficient Users
 ### How do I prepare a `hub.Dataset` for use with PyTorch?
-Because `hub.Dataset` store data as tensors, you can easily convert data in hub format to something that can be consumed by PyTorch.
+Because `hub.Dataset` store data as tensors, you can easily convert data in hub format to something that can be consumed by a PyTorch Dataloader (eg `torch.utils.data.DataLoader`).
 ```python
 data = hub.load('activeloop/mnist')
 pyt_data = data.to_pytorch()
 torch.Dataloader(pyt_data)
 ```
+In this exactly, `pyt_data` is similar in concept to a dataset.
+
 Note: Pay special attention to data types, as data dtype needs to match model dtype.
 ### How can I speed up my transforms?
+Applying operations to a dataset (eg resizing a collection of images) is an "embarrassingly parallel" task that can take advantage of multiprocessing.
+
+You can enable multiprocessing or multithreading in transforms with:
+```python
+@hub.transform(schema=my_schema, scheduler="processed", workers=2)
+def my_transform(x):
+   ...
+```
+Note that for some instances (particularly for io operations such as uploading a `hub.Dataset`), multithreading on a single core might be faster than multiprocessing (due to GIL contention/scheduling).
