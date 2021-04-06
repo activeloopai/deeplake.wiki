@@ -6,8 +6,6 @@ This is a collection of frequently asked questions. For more details, please exp
 Let's create a `hub.Dataset` to hold images. We start by defining a `hub.Schema`:
 
 ```python
-import numpy as np
-import hub
 from hub.schema import Image
 
 my_schema = {
@@ -22,6 +20,8 @@ dst = `mynameisvinn/foo`
 ```
 Now that we have our schema `my_schema` and a destination `dst`, we can instantiate a `hub.Dataset` called `ds`. This object will be empty because we haven't populated it yet.
 ```python
+import hub
+
 n_samples = 100
 ds = hub.Dataset(url, shape=(n_samples,), schema=my_schema)
 ```
