@@ -10,9 +10,9 @@ ds["image", 0] = np.random.uniform((28, 28, 3))
 ```
 
 ### Can I keep my dataset private?
-Of course! When you create a `hub.Dataset object`:
+Of course! If you have a dataset that you'd like to keep private (perhaps when dealing with sensitive data), you can create a private `hub.Dataset`:
 ```python
-hub.Dataset(url='foo', public=False)  # private dataset
+hub.Dataset(url='mynameisvinn/foo', public=False)  # private dataset
 ```
 
 ### How do I pull/download an existing dataset?
