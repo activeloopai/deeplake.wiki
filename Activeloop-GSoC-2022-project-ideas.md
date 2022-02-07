@@ -3,15 +3,15 @@
 
 **Data scientists lose a lot of time managing data. We want to fix that by introducing a new standard for working with unstructured data. Will you help us achieve that?**
 
-This is the Google Summer of Code 2021 (GSoC'21) ideas page for [Hub](github.com/activeloopai/hub). Hub is the fastest way to store, access & manage datasets with version-control for PyTorch/TensorFlow. Hub unifies the storage for datasets, making them streamable & accessible from any machine at any scale for AI/ML. 
+This is the Google Summer of Code 2022 (GSoC'22) ideas page for [Hub](github.com/activeloopai/hub). Hub is the fastest way to store, access & manage datasets with version-control for PyTorch/TensorFlow. Hub unifies the storage for datasets, making them streamable & accessible from any machine at any scale for AI/ML. 
 
-Software 2.0 needs Data 2.0, and Hub delivers it. Most of the time Data Scientists/ML researchers work on data management and preprocessing instead of training models. With Hub, we are fixing this. We store your (even petabyte-scale) datasets as a single NumPy-like array on the cloud, so you can seamlessly access and work with it from any machine. Hub makes any data type (images, text files, audio, or video) stored in the cloud usable as fast as if it were stored on-premise. With the same dataset view, your team can always be in sync.
+Activeloop is building the [Database for AI](https://activeloop.ai/) First step in achieving this is building the dataset format for AI - Hub. With Hub, we store your (even petabyte-scale) datasets as a single NumPy-like array on the cloud, so you can seamlessly access and work with it from any machine. Hub makes any data type (images, text files, audio, or video) stored in the cloud usable as fast as if it were stored on-premise. With the same dataset view, your team can always be in sync.
 
 This page lists a number of ideas for Google Summer of Code projects for Hub, plus give some pointers for potential GSoC students on how to get started with contributing and putting together their application.
 
 ### Who is using Hub?
 
-Hub is developed by team Activeloop ([activeloop.ai](http://activeloop.ai/?utm_source=github&utm_medium=readme&utm_campaign=gsoc)) is being used by Google, Waymo, Red Cross, World Resources Institute, Omdena, and others.
+Hub is developed by team Activeloop ([activeloop.ai](http://activeloop.ai/?utm_source=github&utm_medium=readme&utm_campaign=gsoc)) is being used by Google, Waymo, Red Cross, Oxford UNiversity, John Hopkins University, and others.
 
 ### Hub Features
 
@@ -36,7 +36,7 @@ Hub is developed by team Activeloop ([activeloop.ai](http://activeloop.ai/?utm_s
 
 ### Guidelines & requirements
 
-Hub is participating in GSoC'21 under the [umbrella of Python Software Foundation](http://python-gsoc.org). 
+Hub is participating in GSoC'22 under the [umbrella of Python Software Foundation](http://python-gsoc.org). 
 
 ### Contacting us
 
@@ -81,18 +81,6 @@ Share drafted applications in the #gsoc [Slack channel](http://slack.activeloop.
 ## Project Ideas List
 
 
-### Create an interactive onboarding environment for new users of Hub
-
-[Enhancement]
-
-Rating: Easy
-
-**Description**: As Hub grows, personal introductions to the package become less and less scalable. The project involves creating a script that would instruct the user on how to use Hub in a series of interactive prompts. Like a north star, you can use the R package swirl. The onboarding process should involve the creation, upload, and streaming of datasets as well as transformations and visualization.
-
-- Skills: Python, Data Science, Data Pipelines
-- Expected Outcome: A self-contained Python package using Hub internally.
-- Mentor: [Jakub Boros](https://github.com/haiyangdeperci) (slack: @Jakub)
-
 ### Add efficient support for new types of data
 
 [Enhancement]
@@ -116,7 +104,7 @@ Rating: Easy
 
 - Skills: Python, Data Engineering
 - Expected outcome: The project leads to an addition of a number of datasets to Hub along with tutorials for each of the datasets.
-- Mentor: [Jakub Boros](https://github.com/haiyangdeperci) (slack: @Jakub)
+- Mentor: Fariz Rahman (slack: @Fariz)
 
 ### Integrate Hub with Kubeflow, Metaflow, MLFlow, Horovod, and the like
 
@@ -142,18 +130,6 @@ Rating: Medium
 - Skills: Experience with Python and NLP
 - Expected outcome: This project would result in a better querying system that would get integrated Hub’s API as well as our visualization web app.
 - Mentor: [Abhinav Tuli](https://github.com/AbhinavTuli) (slack: @Abhinav Tuli)
-
-### Designing hashing techniques to efficiently compare large scale, out of core machine learning datasets
-
-[Enhancement]
-
-Rating: Medium
-
-**Description**: Machine learning datasets are often continuously modified yet there is no efficient way to determine if two datasets are the same (aside from changelogs, which are not always available). This challenge becomes especially problematic when the datasets are large (20 GB+) and cannot be easily loaded into memory. This project seeks to design and implement hashing/fingerprinting techniques for comparing large datasets.
-
-- Skills: Python, distributed computing
-- Expected Outcome: This project should result in a Python package that produces a hash/fingerprint for a given dataset.
-- Mentor: [Vin Tang](https://github.com/mynameisvinn) (slack: @Vinn)
 
 ### Simplify high-level API for Hub
 
@@ -222,7 +198,7 @@ The various plugins should be able to work with minimal configuration on various
 - Expected outcome: Pipelines to generate datasets that are plugged into a model and trained to improve the overall model accuracy.
 - Mentor: [Shashank Agarwal](https://github.com/imshashank) (slack : @Shashank Agarwal)
 
-### Auto-connect dataset with generic TensorFlow/PyTorch on hub platform using Ray/Sagemaker.
+### Auto-connect dataset with generic TensorFlow/PyTorch on hub platform using Ray.
 
 [Feature]
 
