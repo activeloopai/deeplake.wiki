@@ -7,7 +7,7 @@ This is the Google Summer of Code 2022 (GSoC'22) ideas page for [Hub](github.com
 
 Activeloop is building the [Database for AI](https://activeloop.ai/) First step in achieving this is building the dataset format for AI - Hub. With Hub, we store your (even petabyte-scale) datasets as a single NumPy-like array on the cloud, so you can seamlessly access and work with it from any machine. Hub makes any data type (images, text files, audio, or video) stored in the cloud usable as fast as if it were stored on-premise. With the same dataset view, your team can always be in sync.
 
-This page lists a number of ideas for Google Summer of Code projects for Hub, plus give some pointers for potential GSoC students on how to get started with contributing and putting together their application.
+This page lists a number of ideas for Google Summer of Code projects for Hub, plus give some pointers for potential GSoC students on how to get started with contributing and putting together their application. All the projects are available for part and full-time capacity, but preference may be given to full-time GSoC contributors.
 
 ### Who is using Hub?
 
@@ -42,7 +42,7 @@ Hub is participating in GSoC'22 under the [umbrella of Python Software Foundatio
 
 Before you apply, you may join the Activeloop Hub Slack (slack.activeloop.ai) to connect with potential mentors to help find interesting projects. Ask questions in #gsoc. This will help you get a head-start! While PRs before applying are not required, they are highly welcome (check out good first issues or upload a requested dataset to Hub)! Please introduce yourselves in #introductions and let us know you’re considering contributing to Hub for GSOC. We are super friendly (or so they say). 
 
-Please hit up @Mikayel or @Vinn anytime in the community slack if you need any help. Alternatively, you may send a note to gsoc@activeloop.ai.
+Please hit up @Mikayel anytime in the community slack if you need any help. Alternatively, you may send a note to gsoc@activeloop.ai.
 
 ### Getting Started
 * If you haven’t already, please join the [Slack channel](http://slack.activeloop.ai)
@@ -116,7 +116,7 @@ Rating: Easy
 
 - Skills: Python, Kubernetes, Kubeflow, Metaflow, and MLFlow,
 - Expected outcome: The project should lead to a Python package that integrates Hub datasets in pipelines and training of Kubeflow, Metaflow, MLFlow, and Horovod packages.
-- Mentor: [Jakub Boros](https://github.com/haiyangdeperci) (slack: @Jakub)
+- Mentor:(slack: @Fariz)
 
 
 ### Query Datasets using natural language
@@ -141,7 +141,7 @@ Rating: Medium
 
 - Skills: general Python, Data Engineering
 - Expected outcome: The project should lead to a proposal of a new Hub API in the form of a Python package.
-- Mentor: [Jakub Boros](https://github.com/haiyangdeperci) (slack: @Jakub)
+- Mentor: (slack: @Fariz)
 
 ### Auto Dataset Tuning: Auto Dataset Generation using hub & hub.transform Generate experiments that generate datasets to improve the overall accuracy of the model.
 
