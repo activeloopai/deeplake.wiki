@@ -91,7 +91,7 @@ Rating: Easy
 
 - Skills: Good experience with Python and familiarity with different types of data
 - Expected outcome: This project would make Hub support even more types of data more efficiently.
-- Mentor: [Abhinav Tuli](https://github.com/AbhinavTuli) (slack: @Abhinav Tuli)
+- Mentor: [Abhinav Tuli](https://github.com/AbhinavTuli) (slack: @Fariz Rahman)
 
 
 ### Explore and optimize popular datasets for Hub
@@ -104,7 +104,7 @@ Rating: Easy
 
 - Skills: Python, Data Engineering
 - Expected outcome: The project leads to an addition of a number of datasets to Hub along with tutorials for each of the datasets.
-- Mentor: Fariz Rahman (slack: @Fariz)
+- Mentor: Fariz Rahman (slack: @Fariz Rahman)
 
 ### Integrate Hub with Kubeflow, Metaflow, MLFlow, Horovod, and the like
 
@@ -116,7 +116,7 @@ Rating: Easy
 
 - Skills: Python, Kubernetes, Kubeflow, Metaflow, and MLFlow,
 - Expected outcome: The project should lead to a Python package that integrates Hub datasets in pipelines and training of Kubeflow, Metaflow, MLFlow, and Horovod packages.
-- Mentor:(slack: @Fariz)
+- Mentor:(slack: @Fariz Rahman)
 
 
 ### Query Datasets using natural language
@@ -129,7 +129,7 @@ Rating: Medium
 
 - Skills: Experience with Python and NLP
 - Expected outcome: This project would result in a better querying system that would get integrated Hub’s API as well as our visualization web app.
-- Mentor: [Abhinav Tuli](https://github.com/AbhinavTuli) (slack: @Abhinav Tuli)
+- Mentor: [Abhinav Tuli](https://github.com/AbhinavTuli) (slack: @Fariz Rahman)
 
 ### Simplify high-level API for Hub
 
@@ -141,7 +141,7 @@ Rating: Medium
 
 - Skills: general Python, Data Engineering
 - Expected outcome: The project should lead to a proposal of a new Hub API in the form of a Python package.
-- Mentor: (slack: @Fariz)
+- Mentor: (slack: @Fariz Rahman)
 
 ### Auto Dataset Tuning: Auto Dataset Generation using hub & hub.transform Generate experiments that generate datasets to improve the overall accuracy of the model.
 
@@ -196,7 +196,7 @@ The various plugins should be able to work with minimal configuration on various
 
 - Skills: Data Engineering, Machine Learning, Python, Tensorflow/Pytorch, Data Science
 - Expected outcome: Pipelines to generate datasets that are plugged into a model and trained to improve the overall model accuracy.
-- Mentor: [Shashank Agarwal](https://github.com/imshashank) (slack : @Shashank Agarwal)
+- Mentor: [Shashank Agarwal](https://github.com/imshashank) (slack : @Fariz Rahman)
 
 ### Auto-connect dataset with generic TensorFlow/PyTorch on hub platform using Ray.
 
@@ -208,7 +208,7 @@ Rating: Hard
 
 - Skills: Data Engineering, Machine Learning, Python, Tensorflow/Pytorch, Data Science
 - Expected outcomes: One-click no configuration training.
-- Mentor: [Shashank Agarwal](https://github.com/imshashank) (slack : @Shashank Agarwal)
+- Mentor: [Shashank Agarwal](https://github.com/imshashank) (slack : @Fariz Rahman)
 
 ### Automatic Generation of schema from directory
 
@@ -220,7 +220,7 @@ Rating: Hard
 
 - Skills: Good experience with Python and Dataset management. ML experience might also be required if the proposed solution uses ML to auto infer the schema from the directory structure.
 - Expected outcome: This project would make Hub API very easy for the end-user by allowing them to automatically infer the schema from the directory.
-- Mentor: [Davit Buniatyan](https://github.com/davidbuniat) (slack: @Davit)
+- Mentor: [Davit Buniatyan](https://github.com/davidbuniat) (slack: @Fariz Rahman)
 
 ### Custom learned compression for storing arrays
 
@@ -232,5 +232,5 @@ Rating: Hard
 
 - Skills: Good experience with Python, ML, and C++.
 - Expected outcome: Custom learned lossless compression technique for storing a dataset. Either the model does the compression or finds the best kernel within classic algorithms. Specific datasets learn the data distribution first and then efficiently compress it. Requires extensive benchmarking for both efficiency and effectiveness of the compression technique.
-- Mentor: [Davit Buniatyan](https://github.com/davidbuniat) (slack: @Davit)
+- Mentor: [Davit Buniatyan](https://github.com/davidbuniat) (slack: @Fariz Rahman)
 
