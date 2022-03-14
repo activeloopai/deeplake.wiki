@@ -51,7 +51,7 @@ Please hit up @Mikayel anytime in the community slack if you need any help. Alte
 * If you are comfortable enough to submit a PR, here is the [template](https://github.com/activeloopai/Hub/issues/new/choose) to do so.
 
 **Note** :
-We don’t use any unusual libraries apart from [Zarr](https://github.com/zarr-developers/zarr-python) and [Bugout](https://github.com/bugout-dev/humbug) for telemetry. We use git for source control (the [contributing guide](https://github.com/activeloopai/Hub/blob/master/CONTRIBUTING.md) should be helpful here)
+We don’t use any unusual libraries apart from [Bugout](https://github.com/bugout-dev/humbug) for telemetry. We use git for source control (the [contributing guide](https://github.com/activeloopai/Hub/blob/master/CONTRIBUTING.md) should be helpful here)
 
 ### Contributing to Hub within GSOC
 
