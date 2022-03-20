@@ -198,18 +198,6 @@ The various plugins should be able to work with minimal configuration on various
 - Expected outcome: Pipelines to generate datasets that are plugged into a model and trained to improve the overall model accuracy.
 - Mentor: Fariz Rahman (slack : @Fariz Rahman)
 
-### Auto-connect dataset with generic TensorFlow/PyTorch on hub platform using Ray.
-
-[Feature]
-
-Rating: Hard
-
-**Description**: The biggest time-consuming task for Data Scientists is to make the training job work. We want to add an "auto" layer in between that connects the dataset to a list of generic models. This includes the auto transformation of data sets to fit into the given model. The input for these models is generic. The task involves auto inferring of schema, auto transforming based on the range of schema accepted by the model, and then training the model. We want to allow ‘one click’ training of any dataset on the Activeloop Hub to Sagemaker/Tensorflow/Pytorch.
-
-- Skills: Data Engineering, Machine Learning, Python, Tensorflow/Pytorch, Data Science
-- Expected outcomes: One-click no configuration training.
-- Mentor: Fariz Rahman (slack : @Fariz Rahman)
-
 ### Automatic Generation of schema from directory
 
 [Enhancement]
