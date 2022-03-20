@@ -196,7 +196,7 @@ The various plugins should be able to work with minimal configuration on various
 
 - Skills: Data Engineering, Machine Learning, Python, Tensorflow/Pytorch, Data Science
 - Expected outcome: Pipelines to generate datasets that are plugged into a model and trained to improve the overall model accuracy.
-- Mentor: [Shashank Agarwal](https://github.com/imshashank) (slack : @Fariz Rahman)
+- Mentor: Fariz Rahman (slack : @Fariz Rahman)
 
 ### Auto-connect dataset with generic TensorFlow/PyTorch on hub platform using Ray.
 
@@ -204,11 +204,11 @@ The various plugins should be able to work with minimal configuration on various
 
 Rating: Hard
 
-**Description**: The biggest time-consuming task for Data Scientists is to make the training job work. We want to add an "auto" layer in between that connects the dataset to a list of generic models. This includes the auto transformation of data sets to fit into the given model. The input for these models is generic. The task involves auto inferring of schema, auto transforming based on the range of schema accepted by the model, and then training the model. We want to allow ‘one click’ training of any dataset on the active loop hub to Sagemaker/Tensorflow/Pytorch.
+**Description**: The biggest time-consuming task for Data Scientists is to make the training job work. We want to add an "auto" layer in between that connects the dataset to a list of generic models. This includes the auto transformation of data sets to fit into the given model. The input for these models is generic. The task involves auto inferring of schema, auto transforming based on the range of schema accepted by the model, and then training the model. We want to allow ‘one click’ training of any dataset on the Activeloop Hub to Sagemaker/Tensorflow/Pytorch.
 
 - Skills: Data Engineering, Machine Learning, Python, Tensorflow/Pytorch, Data Science
 - Expected outcomes: One-click no configuration training.
-- Mentor: [Shashank Agarwal](https://github.com/imshashank) (slack : @Fariz Rahman)
+- Mentor: Fariz Rahman (slack : @Fariz Rahman)
 
 ### Automatic Generation of schema from directory
 
@@ -220,7 +220,7 @@ Rating: Hard
 
 - Skills: Good experience with Python and Dataset management. ML experience might also be required if the proposed solution uses ML to auto infer the schema from the directory structure.
 - Expected outcome: This project would make Hub API very easy for the end-user by allowing them to automatically infer the schema from the directory.
-- Mentor: [Davit Buniatyan](https://github.com/davidbuniat) (slack: @Fariz Rahman)
+- Mentor: Fariz Rahman (slack: @Fariz Rahman)
 
 ### Custom learned compression for storing arrays
 
@@ -232,5 +232,5 @@ Rating: Hard
 
 - Skills: Good experience with Python, ML, and C++.
 - Expected outcome: Custom learned lossless compression technique for storing a dataset. Either the model does the compression or finds the best kernel within classic algorithms. Specific datasets learn the data distribution first and then efficiently compress it. Requires extensive benchmarking for both efficiency and effectiveness of the compression technique.
-- Mentor: [Davit Buniatyan](https://github.com/davidbuniat) (slack: @Fariz Rahman)
+- Mentor: Fariz Rahman (slack: @Fariz Rahman)
 
