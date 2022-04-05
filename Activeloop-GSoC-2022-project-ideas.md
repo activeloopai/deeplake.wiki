@@ -91,7 +91,7 @@ Rating: Easy
 
 - Skills: Good experience with Python and familiarity with different types of data
 - Expected outcome: This project would make Hub support even more types of data more efficiently.
-- Mentor: [Abhinav Tuli](https://github.com/AbhinavTuli) (slack: @Fariz Rahman)
+- Mentor: Fariz Rahman(slack: @Fariz Rahman)
 
 
 ### Explore and optimize popular datasets for Hub
@@ -129,7 +129,7 @@ Rating: Medium
 
 - Skills: Experience with Python and NLP
 - Expected outcome: This project would result in a better querying system that would get integrated Hub’s API as well as our visualization web app.
-- Mentor: [Abhinav Tuli](https://github.com/AbhinavTuli) (slack: @Fariz Rahman)
+- Mentor: Fariz Rahman (slack: @Fariz Rahman)
 
 ### Simplify high-level API for Hub
 
@@ -141,7 +141,7 @@ Rating: Medium
 
 - Skills: general Python, Data Engineering
 - Expected outcome: The project should lead to a proposal of a new Hub API in the form of a Python package.
-- Mentor: (slack: @Fariz Rahman)
+- Mentor: Fariz Rahman (slack: @Fariz Rahman)
 
 ### Auto Dataset Tuning: Auto Dataset Generation using hub & hub.transform Generate experiments that generate datasets to improve the overall accuracy of the model.
 
